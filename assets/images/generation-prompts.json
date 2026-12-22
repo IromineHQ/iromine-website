@@ -1,0 +1,74 @@
+{
+  "generator": "Built-in image_gen",
+  "note": "AI-generated illustrative scenes; not photographs of actual iromine properties, employees, guests, or dishes.",
+  "assets": [
+    {
+      "name": "hero-onsen",
+      "prompt": "Use case: photorealistic-natural. Asset type: wide website hero photograph, landscape 1536x1024. Create an editorial travel photograph of an imaginary rural Japanese onsen village at blue hour, a gentle river curving through traditional dark timber ryokan buildings, glowing amber windows and a few lanterns on the right, layered forested mountains and lingering pale peach sunset in the distance. View from across the water with intimate human scale, not aerial. Warm lights against deep blue-green trees, authentic weathered timber and stone. Restrained film color, realistic light and texture, premium Japanese travel magazine photography. Composition: village and light concentrated on right half, quieter darker river and trees on left half for white headline overlay, landscape extends edge to edge. No text, lettering, logos, watermark, famous landmarks or recognizable real properties. Single photograph, not a collage. Save as hero-onsen."
+    },
+    {
+      "name": "concept-landscape",
+      "prompt": "Use case: photorealistic-natural. Create one premium Japanese travel magazine photograph, authentic materials, restrained warm film tones, realistic natural light, no text, signage, logos, watermarks or collage. Fictional scene, no recognizable real property or person. Portrait 1024x1536. Early autumn Japanese mountain valley with a winding river seen from a quiet hillside, layered misty mountains, vivid but natural burnt-orange maple leaves framing the upper edge and green forest below. Warm dawn light, tranquil sense of place, landscape fills frame."
+    },
+    {
+      "name": "concept-taste",
+      "prompt": "Use case: photorealistic-natural. Create one premium Japanese travel magazine photograph, authentic materials, restrained warm film tones, realistic natural light, no text, signage, logos, watermarks or collage. Fictional scene, no recognizable real property or person. Portrait 1024x1536. Intimate close-up of a handmade speckled ceramic plate with an artfully arranged small seasonal Japanese dish: grilled fish, a piece of pumpkin and delicate green garnish. Dark wood dining table, soft side window light, shallow depth of field, tactile ceramic, appetizing real portions."
+    },
+    {
+      "name": "concept-nature",
+      "prompt": "Use case: photorealistic-natural. Create one premium Japanese travel magazine photograph, authentic materials, restrained warm film tones, realistic natural light, no text, signage, logos, watermarks or collage. Fictional scene, no recognizable real property or person. Portrait 1024x1536. Small clear stream flowing between moss-covered stones in a Japanese woodland, delicate ferns, rich deep green foliage, soft sunlight filtering through trees, water ripples with subtly blurred motion. Ground-level intimate viewpoint, immersive quiet nature, no buildings or people."
+    },
+    {
+      "name": "concept-people",
+      "prompt": "Use case: photorealistic-natural. Create one premium Japanese travel magazine photograph, authentic materials, restrained warm film tones, realistic natural light, no text, signage, logos, watermarks or collage. Fictional scene, no recognizable real property or person. Portrait 1024x1536. Candid respectful environmental portrait of a fictional Japanese woman in her early sixties, wearing a simple indigo linen apron over cream clothes, standing at a rural produce stall and holding a wicker basket of seasonal vegetables at waist height. Warm relaxed smile, looking slightly off camera toward a traveler, authentic wooden village shop background with no writing, soft morning light. Hands anatomically natural."
+    },
+    {
+      "name": "ryokan-entrance",
+      "prompt": "Use case: photorealistic-natural. One premium editorial photograph for a Japanese hospitality website. Authentic architecture and materials, warm restrained film color, realistic natural lighting and texture. Fictional unbranded property and fictional people. No text, writing, logos, watermark, collage, famous locations. Portrait 1024x1536. Inviting intimate entrance of a traditional rural ryokan at dusk, weathered wooden sliding doors, simple unmarked cream noren curtains, warm amber light from within, stepping stones and a low moss garden, one glowing paper lantern. Eye level symmetrical architectural photograph. Quiet, understated and welcoming."
+    },
+    {
+      "name": "ryokan-bath",
+      "prompt": "Use case: photorealistic-natural. One premium editorial photograph for a Japanese hospitality website. Authentic architecture and materials, warm restrained film color, realistic natural lighting and texture. Fictional unbranded property and fictional people. No text, writing, logos, watermark, collage, famous locations. Landscape 1536x1024. Beautiful empty outdoor Japanese onsen bath beside a traditional timber inn, natural stone rim and gentle steam, view of a green maple garden and distant hills, morning sunlight. Broad inviting pool in foreground, clean water, authentic modest luxury. No people."
+    },
+    {
+      "name": "business-hotel",
+      "prompt": "Use case: photorealistic-natural. One premium editorial photograph for a Japanese hospitality website. Authentic architecture and materials, warm restrained film color, realistic natural lighting and texture. Fictional unbranded property and fictional people. No text, writing, logos, watermark, collage, famous locations. Landscape 1536x1024. Refined compact Japanese business hotel reception, light oak check-in desk on right, neutral plaster walls, minimalist pendant lights, two lounge chairs and a broad window with soft city daylight. Practical welcoming contemporary interior, orderly and accessible, architectural photography. No people, no screens with writing."
+    },
+    {
+      "name": "service-technology",
+      "prompt": "Use case: photorealistic-natural. One premium editorial photograph for a Japanese hospitality website. Authentic architecture and materials, warm restrained film color, realistic natural lighting and texture. Fictional unbranded property and fictional people. No text, writing, logos, watermark, collage, famous locations. Landscape 1536x1024. Candid Japanese hotel staff member in a navy work jacket standing behind a warm wooden front desk, viewing a tablet supported with both hands. Three-quarter profile, natural focused expression, tablet screen angled away from camera, warm shoji light and hospitality interior behind. Framing waist-up with face and tablet safely inside central 70 percent, convincing anatomy."
+    },
+    {
+      "name": "service-welcome",
+      "prompt": "Use case: photorealistic-natural. One premium editorial photograph for a Japanese hospitality website. Authentic architecture and materials, warm restrained film color, realistic natural lighting and texture. Fictional unbranded property and fictional people. No text, writing, logos, watermark, collage, famous locations. Landscape 1536x1024. A fictional middle-aged Japanese ryokan hostess in a muted terracotta kimono welcoming two adult travelers seen partially from behind at a timber entrance. Hostess smiles gently, hands resting naturally together at waist, warm candid interaction, soft afternoon light. Medium wide composition with all heads safely in central frame."
+    },
+    {
+      "name": "service-village",
+      "prompt": "Use case: photorealistic-natural. One premium editorial photograph for a Japanese hospitality website. Authentic architecture and materials, warm restrained film color, realistic natural lighting and texture. Fictional unbranded property and fictional people. No text, writing, logos, watermark, collage, famous locations. Landscape 1536x1024. Pedestrian view along a quiet small Japanese hot spring village street in late afternoon, varied traditional timber inns on both sides, warm window lights, stone pavement with a narrow water channel, distant wooded hills. Carefully maintained but authentic lived-in architecture, inviting regional character, no signage or people."
+    },
+    {
+      "name": "human-hospitality",
+      "prompt": "Use case: photorealistic-natural. One premium editorial photograph for a Japanese hospitality website. Authentic architecture and materials, warm restrained film color, realistic natural lighting and texture. Fictional unbranded property and fictional people. No text, writing, logos, watermark, collage, famous locations. Portrait 1024x1536. Candid interaction inside an airy Japanese ryokan tatami guestroom: fictional Japanese female host in her forties in a muted sage kimono kneeling on one side of a low table, smiling in conversation with an adult female traveler sitting opposite. Two ceramic tea cups already on table, both people's hands resting naturally, broad shoji window light, garden beyond, natural friendly expressions. Medium environmental composition showing both faces fully, understated genuine care."
+    },
+    {
+      "name": "food-kaiseki",
+      "prompt": "Use case: photorealistic-natural. Single premium editorial photograph for Japanese hospitality brand, authentic materials, restrained warm film tones, realistic lighting and proportions, no text, logos, watermarks or collage. Fictional unbranded scene. Portrait 1024x1536. High oblique view of a beautifully arranged intimate seasonal Japanese kaiseki dinner on a dark walnut table. About seven carefully spaced handmade ceramic dishes: sashimi with shiso, grilled fish, simmered seasonal vegetables, a small rice bowl, a lacquer soup bowl, a delicate appetizer and pickles. Elegant restrained serving sizes, warm soft sidelight, tactile pottery, appetizing realistic food, sophisticated calm composition."
+    },
+    {
+      "name": "food-breakfast",
+      "prompt": "Use case: photorealistic-natural. Single premium editorial photograph for Japanese hospitality brand, authentic materials, restrained warm film tones, realistic lighting and proportions, no text, logos, watermarks or collage. Fictional unbranded scene. Landscape 1536x1024. Inviting traditional Japanese ryokan breakfast on a wooden tray, grilled salmon, steamed rice, miso soup, rolled omelette and small vegetable dishes, tea cup. Soft bright morning window light, pale oak table, gentle shadows, view from high angle. All important dishes arranged across middle band for a wide 2:1 crop."
+    },
+    {
+      "name": "food-ingredients",
+      "prompt": "Use case: photorealistic-natural. Single premium editorial photograph for Japanese hospitality brand, authentic materials, restrained warm film tones, realistic lighting and proportions, no text, logos, watermarks or collage. Fictional unbranded scene. Square 1024x1024. Close-up still life of fresh seasonal Japanese local produce in a shallow bamboo basket on rustic wood: small daikon with leaves, shiitake mushrooms, carrots, green shishito peppers, one dark green kabocha squash. A few earthy imperfections, crisp natural textures, diffused daylight, full basket in frame."
+    },
+    {
+      "name": "food-chef",
+      "prompt": "Use case: photorealistic-natural. Single premium editorial photograph for Japanese hospitality brand, authentic materials, restrained warm film tones, realistic lighting and proportions, no text, logos, watermarks or collage. Fictional unbranded scene. Square 1024x1024. Fictional Japanese chef in his fifties wearing a clean plain white chef jacket and simple white cap, quietly concentrating while finishing a small ceramic plate in a tidy restaurant kitchen. Three-quarter medium view, face and hands visible within central frame, one hand delicately placing a green herb with fingertips and other hand resting at plate edge, anatomically natural hands. Soft warm light and muted steel background, no spectacle or flames."
+    },
+    {
+      "name": "closing-lanterns",
+      "prompt": "Use case: photorealistic-natural. Single premium editorial photograph for Japanese hospitality brand, authentic materials, restrained warm film tones, realistic lighting and proportions, no text, logos, watermarks or collage. Fictional unbranded scene. Landscape 1536x1024. Atmospheric night photograph along a quiet traditional Japanese ryokan timber veranda with paper lanterns and amber shoji windows on the far right, stone garden path and dim moss garden on left. Warm pools of light against deep blue night, shallow perspective leading away toward right, intimate poetic sense of shelter. Left two-thirds subdued and uncluttered to carry white website text. No people, no writing on lanterns."
+    }
+  ]
+}
