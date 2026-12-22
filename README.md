@@ -53,8 +53,10 @@ the decorative full-bleed backgrounds have empty alt text.
 
 ## Open items
 
-- Contact: the links open a modal form delivered through FormSubmit to the configured inbox.
-  FormSubmit requires a one-time activation from that inbox after the first submission.
+- Contact: the links open a modal form delivered through FormSubmit to the configured inbox,
+  then replace the form with an in-modal thank-you message. `thanks.html` remains as a
+  no-JavaScript fallback. FormSubmit requires a one-time activation from that inbox after
+  the first submission.
 - Belief line wording: this site uses the founder's 「一隅を照らす、その灯を世界へ。」;
   the brochure uses 「一隅を照らし、その灯火を世界へ。」 — pick one.
 - Mobile menu: nav links are hidden below 760 px (only お問い合わせ shows). TODO in `style.css`.
