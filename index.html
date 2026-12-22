@@ -276,7 +276,7 @@
     <p class="eyebrow">CONTACT</p>
     <h2 class="contact-modal__title" id="contact-modal-title">お問い合わせ</h2>
     <p class="contact-modal__intro">ご相談内容をお聞かせください。担当者よりご連絡します。</p>
-    <form action="https://formsubmit.co/hello@iromine.com" method="POST">
+    <form id="inquiry-form" method="POST">
       <input type="hidden" name="_subject" value="iromine website お問い合わせ">
       <input type="hidden" name="_template" value="table">
       <input type="hidden" name="_captcha" value="false">
@@ -306,6 +306,8 @@
 <script>
   const contactModal = document.querySelector('.contact-modal');
   const inquiryType = document.querySelector('#inquiry-type');
+  const inquiryForm = document.querySelector('#inquiry-form');
+  inquiryForm.action = `https://formsubmit.co/${atob('aGVsbG9AaXJvbWluZS5jb20=')}`;
   const openContactModal = (event) => {
     event.preventDefault();
     const inquiry = event.currentTarget.dataset.inquiry;
