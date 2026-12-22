@@ -23,7 +23,7 @@
       <a href="#properties">宿のかたち</a>
       <a href="#food">食</a>
       <a href="#company">会社概要</a>
-      <a href="#contact" class="btn btn--primary btn--sm">お問い合わせ</a>
+      <a href="#contact" class="btn btn--primary btn--sm js-contact-open">お問い合わせ</a>
     </nav>
   </div>
 </header>
@@ -39,7 +39,7 @@
     <h1 class="hero__title mincho">世界中の個性豊かな宿に、<br>テクノロジーと人の力で<br>火を灯す。</h1>
     <p class="hero__vision mincho">旅を、心が動く体験に。<br>世界を、もっと幸せに。</p>
     <div class="btn-row">
-      <a href="#contact" class="btn btn--primary">オーナーの皆さまへ</a>
+      <a href="#contact" class="btn btn--primary js-contact-open" data-inquiry="宿のオーナー・経営者">オーナーの皆さまへ</a>
       <a href="#concept" class="btn btn--outline-light">iromine について</a>
     </div>
   </div>
@@ -239,9 +239,8 @@
       <p>宿の経営、運営受託、事業承継・投資のご相談をお待ちしています。</p>
     </div>
     <div class="contact__links">
-      <!-- TODO: 問い合わせフォームまたは mailto: のリンク先 -->
-      <a href="#" class="contact-link">宿のオーナー・経営者の皆さま <span aria-hidden="true">→</span></a>
-      <a href="#" class="contact-link">投資家・パートナーの皆さま <span aria-hidden="true">→</span></a>
+      <a href="#contact-form" class="contact-link js-contact-open" data-inquiry="宿のオーナー・経営者">宿のオーナー・経営者の皆さま <span aria-hidden="true">→</span></a>
+      <a href="#contact-form" class="contact-link js-contact-open" data-inquiry="投資家・パートナー">投資家・パートナーの皆さま <span aria-hidden="true">→</span></a>
     </div>
   </div>
 </section>
@@ -263,12 +262,72 @@
         <a href="#business">事業</a>
         <a href="#properties">宿のかたち</a>
         <a href="#food">食</a>
-        <a href="#contact">お問い合わせ</a>
+        <a href="#contact-form" class="js-contact-open">お問い合わせ</a>
       </nav>
     </div>
     <p class="site-footer__copy">© 2026 いろみね株式会社</p>
   </div>
 </footer>
+
+<div class="contact-modal" id="contact-form" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title" hidden>
+  <div class="contact-modal__backdrop js-contact-close" aria-hidden="true"></div>
+  <div class="contact-modal__panel">
+    <button class="contact-modal__close js-contact-close" type="button" aria-label="閉じる">×</button>
+    <p class="eyebrow">CONTACT</p>
+    <h2 class="contact-modal__title" id="contact-modal-title">お問い合わせ</h2>
+    <p class="contact-modal__intro">ご相談内容をお聞かせください。担当者よりご連絡します。</p>
+    <form action="https://formsubmit.co/hello@iromine.com" method="POST">
+      <input type="hidden" name="_subject" value="iromine website お問い合わせ">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_next" value="https://irominehq.github.io/iromine-website/?sent=1">
+      <input class="contact-form__honeypot" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label>お問い合わせ種別
+        <select name="お問い合わせ種別" id="inquiry-type" required>
+          <option value="宿のオーナー・経営者">宿のオーナー・経営者</option>
+          <option value="投資家・パートナー">投資家・パートナー</option>
+          <option value="その他">その他</option>
+        </select>
+      </label>
+      <label>お名前
+        <input type="text" name="お名前" autocomplete="name" required>
+      </label>
+      <label>メールアドレス
+        <input type="email" name="メールアドレス" autocomplete="email" required>
+      </label>
+      <label>お問い合わせ内容
+        <textarea name="お問い合わせ内容" rows="5" required></textarea>
+      </label>
+      <button class="btn btn--primary contact-form__submit" type="submit">送信する <span aria-hidden="true">→</span></button>
+    </form>
+  </div>
+</div>
+
+<script>
+  const contactModal = document.querySelector('.contact-modal');
+  const inquiryType = document.querySelector('#inquiry-type');
+  const openContactModal = (event) => {
+    event.preventDefault();
+    const inquiry = event.currentTarget.dataset.inquiry;
+    if (inquiry) inquiryType.value = inquiry;
+    contactModal.hidden = false;
+    document.body.classList.add('modal-open');
+    contactModal.querySelector('input[name="お名前"]').focus();
+  };
+  const closeContactModal = () => {
+    contactModal.hidden = true;
+    document.body.classList.remove('modal-open');
+  };
+  document.querySelectorAll('.js-contact-open').forEach((trigger) => {
+    trigger.addEventListener('click', openContactModal);
+  });
+  document.querySelectorAll('.js-contact-close').forEach((trigger) => {
+    trigger.addEventListener('click', closeContactModal);
+  });
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && !contactModal.hidden) closeContactModal();
+  });
+</script>
 
 </body>
 </html>
