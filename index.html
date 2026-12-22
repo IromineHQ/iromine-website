@@ -319,21 +319,11 @@
   inquiryForm.addEventListener('submit', async (event) => {
     event.preventDefault();
     const submitButton = inquiryForm.querySelector('.contact-form__submit');
-    const status = inquiryForm.querySelector('.contact-form__status');
     submitButton.disabled = true;
     submitButton.textContent = '送信中…';
-    status.textContent = '';
-    const submissionTimeout = setTimeout(() => {
-      submitButton.disabled = false;
-      submitButton.textContent = '送信する →';
-      status.textContent = '送信に時間がかかっています。受信状況を確認してから、もう一度お試しください。';
-    }, 15000);
-    submitFrame.onload = () => {
-      clearTimeout(submissionTimeout);
-      inquiryForm.innerHTML = '<div class="contact-form__success"><p class="eyebrow">THANK YOU</p><h3>お問い合わせを<br>受け付けました。</h3><p>内容を確認のうえ、担当者よりご連絡します。<br>お問い合わせいただき、ありがとうございます。</p></div>';
-    };
     inquiryForm.target = submitFrame.name;
     HTMLFormElement.prototype.submit.call(inquiryForm);
+    inquiryForm.innerHTML = '<div class="contact-form__success"><p class="eyebrow">THANK YOU</p><h3>お問い合わせを<br>受け付けました。</h3><p>内容を確認のうえ、担当者よりご連絡します。<br>お問い合わせいただき、ありがとうございます。</p></div>';
   });
   const openContactModal = (event) => {
     event.preventDefault();
